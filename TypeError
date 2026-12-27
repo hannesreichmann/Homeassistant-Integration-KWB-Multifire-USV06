@@ -46,23 +46,21 @@ class KWBDataUpdateCoordinator(DataUpdateCoordinator):
             else: runs[-1].append(a)
         for run in runs:
             try:
-                try: rr = self.client.read_holding_registers(run[0]+self.offset, count=len(run), slave=self.unit)
-                except TypeError: rr = self.client.read_holding_registers(run[0]+self.offset, count=len(run), unit=self.unit)
+                rr = self.client.read_holding_registers(run[0]+self.offset, count=len(run), device_id=self.unit)
                 if rr.isError(): raise IOError(str(rr))
                 values.update({a: v for a,v in zip(run,rr.registers)})
             except Exception:
                 # Some firmware rejects ranges containing reserved registers; retry individually.
                 for a in run:
                     try:
-                        try: rr = self.client.read_holding_registers(a+self.offset,count=1,slave=self.unit)
-                        except TypeError: rr = self.client.read_holding_registers(a+self.offset,count=1,unit=self.unit)
+                         rr = self.client.read_holding_registers(a+self.offset,count=1,device_id=self.unit)
                         if not rr.isError(): values[a]=rr.registers[0]
                     except Exception: pass
         # 32-bit Betriebsstunden (two words, big-endian word order).
         a=2336+self.offset
         try:
-            try: rr=self.client.read_holding_registers(a,count=2,slave=self.unit)
-            except TypeError: rr=self.client.read_holding_registers(a,count=2,unit=self.unit)
+ 
+            rr=self.client.read_holding_registers(a,count=2,device_id=self.unit)
             if not rr.isError() and len(rr.registers)>=2: values[2336]=(rr.registers[0]<<16)|rr.registers[1]
         except Exception: pass
         if 2300 not in values: raise UpdateFailed("Keine gültige Antwort auf Modbus-Register 2300")
@@ -75,8 +73,7 @@ class KWBDataUpdateCoordinator(DataUpdateCoordinator):
     def _write(self, address, value):
         if not self.client.connect(): raise HomeAssistantError("Keine Verbindung zur KWB")
         try:
-            try: result=self.client.write_register(address+self.offset, int(value), slave=self.unit)
-            except TypeError: result=self.client.write_register(address+self.offset, int(value), unit=self.unit)
+            result=self.client.write_register(address+self.offset, int(value), device_id=self.unit)
             if result.isError(): raise HomeAssistantError(f"Schreibfehler Register {address}: {result}")
         finally: self.client.close()
 
