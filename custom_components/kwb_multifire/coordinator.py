@@ -59,8 +59,8 @@ class KWBDataUpdateCoordinator(DataUpdateCoordinator):
         # 32-bit Betriebsstunden (two words, big-endian word order).
         a=2336+self.offset
         try:
- 
-            rr=self.client.read_holding_registers(a,count=2,device_id=self.unit)
+                        rr = self.client.read_holding_registers(a,count=2,device_id=self.unit)
+
             if not rr.isError() and len(rr.registers)>=2: values[2336]=(rr.registers[0]<<16)|rr.registers[1]
         except Exception: pass
         if 2300 not in values: raise UpdateFailed("Keine gültige Antwort auf Modbus-Register 2300")
