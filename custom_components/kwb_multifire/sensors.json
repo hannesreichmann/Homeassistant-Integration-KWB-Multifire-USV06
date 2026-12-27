@@ -1,0 +1,830 @@
+[
+  {
+    "key": "boiler_request",
+    "name": "Kesselanforderung",
+    "address": 2334,
+    "kind": "binary",
+    "unit": null,
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "return_lift_type",
+    "name": "Art der Rücklaufanhebung",
+    "address": 2335,
+    "kind": "sensor",
+    "unit": null,
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "operating_hours",
+    "name": "Betriebsstunden",
+    "address": 2336,
+    "kind": "long",
+    "unit": "h",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "boiler_output",
+    "name": "Kesselleistung",
+    "address": 2338,
+    "kind": "sensor",
+    "unit": "%",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "boiler_state",
+    "name": "Kesselstatus",
+    "address": 2339,
+    "kind": "state",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "secondary_air_mean",
+    "name": "Sekundärluftstufe MW",
+    "address": 2340,
+    "kind": "sensor",
+    "unit": "%",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "firebed_min_actual",
+    "name": "Glutbett min",
+    "address": 2341,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "firebed_level",
+    "name": "Glutbett Niveau",
+    "address": 2342,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "firebed_top",
+    "name": "Glutbett Oben",
+    "address": 2343,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "rotary_grate",
+    "name": "Drehrost",
+    "address": 2344,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fire_shutter_status",
+    "name": "Status Brandschutzklappe",
+    "address": 2345,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "flue_gas_temperature",
+    "name": "Rauchgastemperatur",
+    "address": 2346,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "boiler_temperature",
+    "name": "Kesseltemperatur",
+    "address": 2347,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "return_temperature",
+    "name": "Rücklauftemperatur",
+    "address": 2348,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "oxygen",
+    "name": "Sauerstoff",
+    "address": 2349,
+    "kind": "sensor",
+    "unit": "%",
+    "scale": 0.1,
+    "device_class": null
+  },
+  {
+    "key": "flame_temperature",
+    "name": "Flammtemperatur",
+    "address": 2350,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "firebox_vacuum",
+    "name": "Unterdruck Feuerraum",
+    "address": 2351,
+    "kind": "sensor",
+    "unit": "mbar",
+    "scale": 0.01,
+    "device_class": null
+  },
+  {
+    "key": "main_drive_current",
+    "name": "Strom Hauptantrieb",
+    "address": 2354,
+    "kind": "sensor",
+    "unit": "A",
+    "scale": 0.1,
+    "device_class": null
+  },
+  {
+    "key": "fire_shutter_motor",
+    "name": "Motor Brandschutzklappe",
+    "address": 2358,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "cleaning_motor",
+    "name": "Motor Reinigung",
+    "address": 2359,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "ignition_heater",
+    "name": "Zündung Heizung",
+    "address": 2361,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "return_mixer",
+    "name": "Mischer Rücklaufanhebung",
+    "address": 2362,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "ignition_fan",
+    "name": "Zündung Gebläse",
+    "address": 2367,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "rotary_grate_motor",
+    "name": "Motor Drehrost",
+    "address": 2368,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "flue_fan",
+    "name": "Rauchsauger",
+    "address": 2369,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "safety_limiter",
+    "name": "STB",
+    "address": 2370,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fuel_extraction_safety",
+    "name": "TÜB Brennstoff Raumaustragung",
+    "address": 2371,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fire_shutter_open_switch",
+    "name": "Endschalter Auf Brandschutzklappe",
+    "address": 2373,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fire_shutter_closed_switch",
+    "name": "Endschalter Zu Brandschutzklappe",
+    "address": 2375,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fuel_light_barrier_lower",
+    "name": "Lichtschranke unten Raumaustragung",
+    "address": 2379,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "burnout_temperature",
+    "name": "Ausbrandtemperatur",
+    "address": 2381,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "primary_fan",
+    "name": "Primärgebläse",
+    "address": 2382,
+    "kind": "sensor",
+    "unit": "%",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "secondary_fan",
+    "name": "Sekundärgebläse",
+    "address": 2383,
+    "kind": "sensor",
+    "unit": "%",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "induced_draught",
+    "name": "Saugzugstufe",
+    "address": 2384,
+    "kind": "sensor",
+    "unit": "%",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "boiler_pump",
+    "name": "Kesselpumpe",
+    "address": 2385,
+    "kind": "sensor",
+    "unit": "%",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "main_drive_feed_time",
+    "name": "Einschubzeit Hauptantrieb",
+    "address": 2386,
+    "kind": "sensor",
+    "unit": "s",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "main_drive_period",
+    "name": "Periodendauer Hauptantrieb",
+    "address": 2387,
+    "kind": "sensor",
+    "unit": "s",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "main_drive_overheat",
+    "name": "Überhitzung Hauptantrieb",
+    "address": 2388,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "main_drive_max_current",
+    "name": "Strom max. Hauptantrieb",
+    "address": 2389,
+    "kind": "sensor",
+    "unit": "A",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fuel_factor",
+    "name": "Brennstofffaktor",
+    "address": 2391,
+    "kind": "sensor",
+    "unit": "%",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "boiler_target_actual",
+    "name": "Kessel Solltemperatur",
+    "address": 2392,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "secondary_air_target",
+    "name": "Sekundärluftstufe Soll",
+    "address": 2394,
+    "kind": "sensor",
+    "unit": "%",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "oxygen_target",
+    "name": "O2 Soll",
+    "address": 2395,
+    "kind": "sensor",
+    "unit": "%",
+    "scale": 0.1,
+    "device_class": null
+  },
+  {
+    "key": "secondary_boiler_state",
+    "name": "Status Zweitkessel",
+    "address": 2396,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "secondary_boiler_temperature",
+    "name": "Kesseltemperatur Zweitkessel",
+    "address": 2397,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "secondary_boiler_pump",
+    "name": "Kesselpumpe Zweitkessel",
+    "address": 2398,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "secondary_boiler_thermostat",
+    "name": "Thermostat Zweitkessel",
+    "address": 2400,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "secondary_boiler_flue_thermostat",
+    "name": "Rauchgasthermostat Zweitkessel",
+    "address": 2401,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fuel_extraction_status",
+    "name": "Status Raumaustragung",
+    "address": 2403,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fuel_extraction_current",
+    "name": "Strom Raumaustragung",
+    "address": 2404,
+    "kind": "sensor",
+    "unit": "A",
+    "scale": 0.1,
+    "device_class": null
+  },
+  {
+    "key": "fuel_return_motors",
+    "name": "Motoren Rücklauf",
+    "address": 2405,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fuel_extraction_motor",
+    "name": "Raumaustragung Motor",
+    "address": 2406,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fuel_extraction_overheat",
+    "name": "Überhitzung Raumaustragungsmotor",
+    "address": 2407,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fuel_extraction_overfill",
+    "name": "Überfüllschutz Raumaustragung",
+    "address": 2408,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fuel_light_barrier_upper",
+    "name": "Lichtschranke oben Raumaustragung",
+    "address": 2409,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fuel_extraction_max_current",
+    "name": "Strom max. Raumaustragung",
+    "address": 2410,
+    "kind": "sensor",
+    "unit": "A",
+    "scale": 0.1,
+    "device_class": null
+  },
+  {
+    "key": "additional_extraction_current",
+    "name": "Strom Zusatzraumaustragung",
+    "address": 2411,
+    "kind": "sensor",
+    "unit": "A",
+    "scale": 0.1,
+    "device_class": null
+  },
+  {
+    "key": "additional_extraction_status",
+    "name": "Status Zusatzraumaustragung",
+    "address": 2412,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "additional_extraction_request",
+    "name": "Zusatzanforderung Zusatzraumaustr.",
+    "address": 2413,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "additional_extraction_overfill",
+    "name": "Überfüllschutz Zusatzraumaustragung",
+    "address": 2414,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "additional_extraction_overheat",
+    "name": "Überhitzung Zusatzraumaustragungsmotor",
+    "address": 2415,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "additional_extraction_max_current",
+    "name": "Strom max. Zusatzraumaustragung",
+    "address": 2416,
+    "kind": "sensor",
+    "unit": "A",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fault_output_1",
+    "name": "Ausgang Störung 1",
+    "address": 2417,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "fault_output_2",
+    "name": "Ausgang Störung 2",
+    "address": 2418,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "power_output",
+    "name": "Leistungsausgang",
+    "address": 2419,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "chimney_sweep_button",
+    "name": "Taste Kaminkehrer",
+    "address": 2426,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "external_1",
+    "name": "Extern 1",
+    "address": 2422,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "external_2",
+    "name": "Extern 2",
+    "address": 2423,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "float_switch",
+    "name": "Schwimmerschalter",
+    "address": 2427,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "ash_container_switch",
+    "name": "Aschebehälter Endschalter",
+    "address": 2428,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "emergency_stop",
+    "name": "Notausschalter",
+    "address": 2429,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "feed_rate",
+    "name": "Einschub",
+    "address": 2430,
+    "kind": "sensor",
+    "unit": "%",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "boiler_cascade",
+    "name": "Kesselfolgeschaltung",
+    "address": 2431,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "dhw_temperature",
+    "name": "Boiler 0 Temperatur",
+    "address": 2434,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "dhw_pump",
+    "name": "Boiler 0 Pumpe",
+    "address": 2435,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "hk0_outdoor",
+    "name": "HK0 Außentemperatur",
+    "address": 2436,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "hk0_room",
+    "name": "HK0 Raumtemperatur",
+    "address": 2437,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "hk0_flow",
+    "name": "HK0 Vorlauftemperatur",
+    "address": 2438,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "hk0_pump",
+    "name": "HK0 Pumpe",
+    "address": 2439,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "buffer_top",
+    "name": "Puffer 0 Temperatur 1",
+    "address": 2440,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "buffer_bottom",
+    "name": "Puffer 0 Temperatur 2",
+    "address": 2441,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "hk1_outdoor",
+    "name": "HK1 Außentemperatur",
+    "address": 2442,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "hk1_room",
+    "name": "HK1 Raumtemperatur",
+    "address": 2443,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "hk1_flow",
+    "name": "HK1 Vorlauftemperatur",
+    "address": 2444,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "hk1_pump",
+    "name": "HK1 Pumpe",
+    "address": 2445,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "hk2_outdoor",
+    "name": "HK2 Außentemperatur",
+    "address": 2446,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "hk2_room",
+    "name": "HK2 Raumtemperatur",
+    "address": 2447,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "hk2_flow",
+    "name": "HK2 Vorlauftemperatur",
+    "address": 2448,
+    "kind": "sensor",
+    "unit": "°C",
+    "scale": 1,
+    "device_class": "temperature"
+  },
+  {
+    "key": "hk2_pump",
+    "name": "HK2 Pumpe",
+    "address": 2449,
+    "kind": "sensor",
+    "unit": "",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "full_load_hours_to_alarm_248",
+    "name": "Volllaststunden bis zum Alarm 248",
+    "address": 2333,
+    "kind": "sensor",
+    "unit": "h",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "mixer_runtime",
+    "name": "Gesamtlaufzeit Mischer Rücklaufanhebung",
+    "address": 2304,
+    "kind": "sensor",
+    "unit": "s",
+    "scale": 1,
+    "device_class": null
+  },
+  {
+    "key": "mixer_pause",
+    "name": "Stehtzeit Mischer Rücklaufanhebung",
+    "address": 2306,
+    "kind": "sensor",
+    "unit": "s",
+    "scale": 1,
+    "device_class": null
+  }
+]
